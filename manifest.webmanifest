@@ -1,0 +1,33 @@
+{
+  "name": "卡莲学院 · Curren Academy",
+  "short_name": "卡莲学院",
+  "description": "卡莲学院 · 四科学习讲义与五分钟闯关练习 ｜ 会计学院常兴盛制作",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#123e3e",
+  "background_color": "#f8f3e6",
+  "icons": [
+    {
+      "src": "./assets/crest-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/crest-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "百词查阅手册",
+      "short_name": "核心百词",
+      "url": "./Core100.html"
+    }
+  ]
+}
