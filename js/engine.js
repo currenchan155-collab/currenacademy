@@ -3,7 +3,11 @@ const subjects=window.COURSE.subjects, all=subjects.flatMap(s=>s.items), words=s
 const language=subjects[3],langChapters=language.chapters;
 const langWords=c=>c.ids.map(id=>builtins.find(q=>q.id===id));
 const distinctWords=pool=>{const seen=new Set();return pool.filter(q=>{const k=q.word.toLowerCase();if(seen.has(k))return false;seen.add(k);return true})};
-const wordCount=test=>distinctWords(words.filter(test)).length;
+// Personal notebook imports stay outside the four core chapters and custom save payload.
+const examWords=window.COURSE.exam.flatMap(({unit,rows})=>rows.map(row=>({
+ ...normalizeWord(row,'u'+row.id.slice(1),'教材'),id:row.id,unit,tags:['期末考试','U'+unit]
+})));
+const wordCount=test=>distinctWords(words.concat(examWords).filter(test)).length;
 const towers=subjects[0].chapters;
 const bookSubjects=subjects.slice(0,3);
 const chapters=bookSubjects.flatMap(s=>s.chapters);
@@ -24,7 +28,7 @@ function validate(raw){
  check(Array.isArray(x.days)&&x.days.every((n,i)=>valid(n)&&(!i||n>x.days[i-1])));
  check(Array.isArray(x.bonus)&&x.bonus.every(v=>typeof v==='string'));
  check(x.records&&x.records.constructor===Object);
- const known=new Set(baseItems.concat(x.custom).map(q=>q.id));
+ const known=new Set(baseItems.concat(examWords,x.custom).map(q=>q.id));
  for(const [id,r] of Object.entries(x.records)){
   const q=known.has(id);
   if(r&&r.reward===undefined)r.reward=0;

@@ -8002,5 +8002,1318 @@ window.COURSE = {
         }
       ]
     }
+  ],
+  "exam": [
+    {
+      "unit": 1,
+      "rows": [
+        {
+          "id": "x101",
+          "word": "view",
+          "meaning": "看待；看法"
+        },
+        {
+          "id": "x102",
+          "word": "incredibly",
+          "meaning": "极其；难以置信地"
+        },
+        {
+          "id": "x103",
+          "word": "attached",
+          "meaning": "依恋的"
+        },
+        {
+          "id": "x104",
+          "word": "homesick",
+          "meaning": "想家的"
+        },
+        {
+          "id": "x105",
+          "word": "early on",
+          "meaning": "在开始阶段"
+        },
+        {
+          "id": "x106",
+          "word": "extroversion",
+          "meaning": "外向性"
+        },
+        {
+          "id": "x107",
+          "word": "serve",
+          "meaning": "对…有用；服务"
+        },
+        {
+          "id": "x108",
+          "word": "overtake",
+          "meaning": "超过；赶上并超越"
+        },
+        {
+          "id": "x109",
+          "word": "crippling",
+          "meaning": "极其有害的；使人丧失能力的"
+        },
+        {
+          "id": "x110",
+          "word": "intimidation",
+          "meaning": "恐吓；威胁"
+        },
+        {
+          "id": "x111",
+          "word": "come by",
+          "meaning": "设法得到"
+        },
+        {
+          "id": "x112",
+          "word": "multiply",
+          "meaning": "成倍增加"
+        },
+        {
+          "id": "x113",
+          "word": "midterm",
+          "meaning": "期中考试"
+        },
+        {
+          "id": "x114",
+          "word": "knock somebody down a peg",
+          "meaning": "挫某人的锐气"
+        },
+        {
+          "id": "x115",
+          "word": "add insult to injury",
+          "meaning": "雪上加霜"
+        },
+        {
+          "id": "x116",
+          "word": "actual",
+          "meaning": "真实的；实际的"
+        },
+        {
+          "id": "x117",
+          "word": "sustain",
+          "meaning": "遭受（伤害等）"
+        },
+        {
+          "id": "x118",
+          "word": "concussion",
+          "meaning": "震荡；脑震荡"
+        },
+        {
+          "id": "x119",
+          "word": "utterly",
+          "meaning": "完全地"
+        },
+        {
+          "id": "x120",
+          "word": "do well",
+          "meaning": "取得成功；表现出色"
+        },
+        {
+          "id": "x121",
+          "word": "relate to",
+          "meaning": "认同；产生共鸣"
+        },
+        {
+          "id": "x122",
+          "word": "semester",
+          "meaning": "学期"
+        },
+        {
+          "id": "x123",
+          "word": "loneliness",
+          "meaning": "孤单；孤独"
+        },
+        {
+          "id": "x124",
+          "word": "option",
+          "meaning": "选择；可选项"
+        },
+        {
+          "id": "x125",
+          "word": "desperate",
+          "meaning": "极度渴望的；绝望的"
+        },
+        {
+          "id": "x126",
+          "word": "fill out",
+          "meaning": "填写（表格）"
+        },
+        {
+          "id": "x127",
+          "word": "put on a brave face",
+          "meaning": "强装镇定；故作坚强"
+        },
+        {
+          "id": "x128",
+          "word": "mere",
+          "meaning": "仅仅的；只不过"
+        },
+        {
+          "id": "x129",
+          "word": "uproot",
+          "meaning": "使离开家园；连根拔起"
+        },
+        {
+          "id": "x130",
+          "word": "late",
+          "meaning": "已故的"
+        },
+        {
+          "id": "x131",
+          "word": "vulnerable",
+          "meaning": "脆弱的；易受伤害的"
+        },
+        {
+          "id": "x132",
+          "word": "convince",
+          "meaning": "使确信"
+        },
+        {
+          "id": "x133",
+          "word": "go through",
+          "meaning": "经历"
+        },
+        {
+          "id": "x134",
+          "word": "back and forth",
+          "meaning": "来回地"
+        },
+        {
+          "id": "x135",
+          "word": "physical therapist",
+          "meaning": "物理治疗师"
+        },
+        {
+          "id": "x136",
+          "word": "pediatrician",
+          "meaning": "儿科医生"
+        },
+        {
+          "id": "x137",
+          "word": "reflect",
+          "meaning": "显示；反映"
+        },
+        {
+          "id": "x138",
+          "word": "disinterest",
+          "meaning": "缺乏兴趣；不感兴趣"
+        },
+        {
+          "id": "x139",
+          "word": "subpar",
+          "meaning": "低于一般水平的"
+        },
+        {
+          "id": "x140",
+          "word": "pursuit",
+          "meaning": "追求"
+        },
+        {
+          "id": "x141",
+          "word": "economics",
+          "meaning": "经济学"
+        },
+        {
+          "id": "x142",
+          "word": "sophomore",
+          "meaning": "（大学）二年级学生"
+        },
+        {
+          "id": "x143",
+          "word": "consult",
+          "meaning": "咨询；请教"
+        },
+        {
+          "id": "x144",
+          "word": "hang up",
+          "meaning": "挂起来；挂断电话"
+        },
+        {
+          "id": "x145",
+          "word": "cleats",
+          "meaning": "防滑钉鞋"
+        },
+        {
+          "id": "x146",
+          "word": "transfer",
+          "meaning": "调动；转学"
+        },
+        {
+          "id": "x147",
+          "word": "soul-searching",
+          "meaning": "深刻反省"
+        },
+        {
+          "id": "x148",
+          "word": "come to grips with something",
+          "meaning": "开始理解并着手处理难题",
+          "phrase": "get to grips with something 同义表达"
+        },
+        {
+          "id": "x149",
+          "word": "transition",
+          "meaning": "过渡；转变"
+        },
+        {
+          "id": "x150",
+          "word": "emphasize",
+          "meaning": "强调"
+        },
+        {
+          "id": "x151",
+          "word": "appease",
+          "meaning": "安抚；平息"
+        },
+        {
+          "id": "x152",
+          "word": "on one's own",
+          "meaning": "独自地；独立地"
+        },
+        {
+          "id": "x153",
+          "word": "coach",
+          "meaning": "训练；指导"
+        },
+        {
+          "id": "x154",
+          "word": "break out of one's shell",
+          "meaning": "放开胆子；摆脱羞怯"
+        },
+        {
+          "id": "x155",
+          "word": "fulfilled",
+          "meaning": "感到满足的"
+        },
+        {
+          "id": "x156",
+          "word": "terrifying",
+          "meaning": "可怕的；令人恐惧的"
+        },
+        {
+          "id": "x157",
+          "word": "inevitability",
+          "meaning": "必然性"
+        },
+        {
+          "id": "x158",
+          "word": "embrace",
+          "meaning": "欣然接受；乐意采纳"
+        },
+        {
+          "id": "x159",
+          "word": "haircut",
+          "meaning": "理发"
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "rows": [
+        {
+          "id": "x201",
+          "word": "transitional",
+          "meaning": "过渡的；转变的"
+        },
+        {
+          "id": "x202",
+          "word": "passage",
+          "meaning": "通路；通道"
+        },
+        {
+          "id": "x203",
+          "word": "significance",
+          "meaning": "重要性；意义"
+        },
+        {
+          "id": "x204",
+          "word": "stillness",
+          "meaning": "安静；静止"
+        },
+        {
+          "id": "x205",
+          "word": "shrill",
+          "meaning": "刺耳的；尖厉的"
+        },
+        {
+          "id": "x206",
+          "word": "sea gull",
+          "meaning": "海鸥"
+        },
+        {
+          "id": "x207",
+          "word": "ever-changing",
+          "meaning": "不断变化的"
+        },
+        {
+          "id": "x208",
+          "word": "surf",
+          "meaning": "激浪；拍岸浪"
+        },
+        {
+          "id": "x209",
+          "word": "frozen",
+          "meaning": "冷淡的；冰冻的"
+        },
+        {
+          "id": "x210",
+          "word": "searching",
+          "meaning": "深入细致的；探究的"
+        },
+        {
+          "id": "x211",
+          "word": "flush",
+          "meaning": "脸红；发红"
+        },
+        {
+          "id": "x212",
+          "word": "pull up",
+          "meaning": "停下；停车"
+        },
+        {
+          "id": "x213",
+          "word": "play out",
+          "meaning": "发生；展开"
+        },
+        {
+          "id": "x214",
+          "word": "come down with something",
+          "meaning": "患上（某种病）"
+        },
+        {
+          "id": "x215",
+          "word": "mononucleosis",
+          "meaning": "腺热；传染性单核细胞增多症"
+        },
+        {
+          "id": "x216",
+          "word": "hangover",
+          "meaning": "宿醉"
+        },
+        {
+          "id": "x217",
+          "word": "stretch out",
+          "meaning": "舒展身体躺下"
+        },
+        {
+          "id": "x218",
+          "word": "phase",
+          "meaning": "阶段"
+        },
+        {
+          "id": "x219",
+          "word": "mumble",
+          "meaning": "嘟哝；含糊地说"
+        },
+        {
+          "id": "x220",
+          "word": "eulogy",
+          "meaning": "悼词；颂词"
+        },
+        {
+          "id": "x221",
+          "word": "clergyman",
+          "meaning": "男性神职人员"
+        },
+        {
+          "id": "x222",
+          "word": "go through the motions",
+          "meaning": "敷衍了事；做做样子"
+        },
+        {
+          "id": "x223",
+          "word": "ceremony",
+          "meaning": "典礼；仪式"
+        },
+        {
+          "id": "x224",
+          "word": "seek out",
+          "meaning": "找出；搜寻"
+        },
+        {
+          "id": "x225",
+          "word": "stature",
+          "meaning": "身高；身材"
+        },
+        {
+          "id": "x226",
+          "word": "peer",
+          "meaning": "身份或地位相同的人；同龄人"
+        },
+        {
+          "id": "x227",
+          "word": "coordinated",
+          "meaning": "动作协调的"
+        },
+        {
+          "id": "x228",
+          "word": "agile",
+          "meaning": "动作敏捷的"
+        },
+        {
+          "id": "x229",
+          "word": "adept",
+          "meaning": "熟练的；擅长的"
+        },
+        {
+          "id": "x230",
+          "word": "pitcher",
+          "meaning": "（棒球）投球手"
+        },
+        {
+          "id": "x231",
+          "word": "varsity",
+          "meaning": "校代表队"
+        },
+        {
+          "id": "x232",
+          "word": "science fair",
+          "meaning": "科学展览会"
+        },
+        {
+          "id": "x233",
+          "word": "exhibit",
+          "meaning": "展出；展览"
+        },
+        {
+          "id": "x234",
+          "word": "circulatory",
+          "meaning": "循环的"
+        },
+        {
+          "id": "x235",
+          "word": "primitive",
+          "meaning": "简陋的；原始的"
+        },
+        {
+          "id": "x236",
+          "word": "crude",
+          "meaning": "粗糙的；粗制的"
+        },
+        {
+          "id": "x237",
+          "word": "compared to",
+          "meaning": "与…相比"
+        },
+        {
+          "id": "x238",
+          "word": "fancy",
+          "meaning": "精致的；花哨的"
+        },
+        {
+          "id": "x239",
+          "word": "computerized",
+          "meaning": "计算机化的"
+        },
+        {
+          "id": "x240",
+          "word": "blinking",
+          "meaning": "（灯光）闪烁的"
+        },
+        {
+          "id": "x241",
+          "word": "embarrassed",
+          "meaning": "感到尴尬的"
+        },
+        {
+          "id": "x242",
+          "word": "round",
+          "meaning": "一轮常规巡视"
+        },
+        {
+          "id": "x243",
+          "word": "plaque",
+          "meaning": "奖牌；纪念匾"
+        },
+        {
+          "id": "x244",
+          "word": "muscular",
+          "meaning": "强壮的；肌肉发达的"
+        },
+        {
+          "id": "x245",
+          "word": "superb",
+          "meaning": "极佳的"
+        },
+        {
+          "id": "x246",
+          "word": "condition",
+          "meaning": "健康状况"
+        },
+        {
+          "id": "x247",
+          "word": "pitch",
+          "meaning": "（棒球）投球"
+        },
+        {
+          "id": "x248",
+          "word": "inning",
+          "meaning": "（棒球）一局；回合"
+        },
+        {
+          "id": "x249",
+          "word": "athletic",
+          "meaning": "体育运动的；健壮的"
+        },
+        {
+          "id": "x250",
+          "word": "failing",
+          "meaning": "弱点；缺点"
+        },
+        {
+          "id": "x251",
+          "word": "perspective",
+          "meaning": "看法；视角"
+        },
+        {
+          "id": "x252",
+          "word": "vanish",
+          "meaning": "突然消失"
+        },
+        {
+          "id": "x253",
+          "word": "yuppie",
+          "meaning": "雅皮士"
+        },
+        {
+          "id": "x254",
+          "word": "insane",
+          "meaning": "十分愚蠢的；疯狂的"
+        },
+        {
+          "id": "x255",
+          "word": "put something on hold",
+          "meaning": "推迟；暂时搁置"
+        },
+        {
+          "id": "x256",
+          "word": "toss",
+          "meaning": "翻来覆去；轻抛"
+        },
+        {
+          "id": "x257",
+          "word": "figure out",
+          "meaning": "弄懂；想出"
+        },
+        {
+          "id": "x258",
+          "word": "come to mind",
+          "meaning": "浮现在脑海中"
+        },
+        {
+          "id": "x259",
+          "word": "palm",
+          "meaning": "手掌"
+        },
+        {
+          "id": "x260",
+          "word": "tighten",
+          "meaning": "变得僵硬；绷紧"
+        },
+        {
+          "id": "x261",
+          "word": "mist",
+          "meaning": "变得模糊不清"
+        },
+        {
+          "id": "x262",
+          "word": "stubble",
+          "meaning": "胡子茬"
+        },
+        {
+          "id": "x263",
+          "word": "chin",
+          "meaning": "下巴"
+        },
+        {
+          "id": "x264",
+          "word": "deserted",
+          "meaning": "空寂无人的"
+        },
+        {
+          "id": "x265",
+          "word": "scurry",
+          "meaning": "碎步疾跑"
+        },
+        {
+          "id": "x266",
+          "word": "stroll",
+          "meaning": "散步；漫步"
+        },
+        {
+          "id": "x267",
+          "word": "musty",
+          "meaning": "有霉味的"
+        },
+        {
+          "id": "x268",
+          "word": "hallway",
+          "meaning": "走廊；门厅"
+        },
+        {
+          "id": "x269",
+          "word": "elbow",
+          "meaning": "肘"
+        },
+        {
+          "id": "x270",
+          "word": "bend an elbow",
+          "meaning": "喝酒"
+        },
+        {
+          "id": "x271",
+          "word": "clumsy",
+          "meaning": "笨拙的；缺乏技巧的"
+        },
+        {
+          "id": "x272",
+          "word": "trite",
+          "meaning": "老生常谈的；陈腐的"
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "rows": [
+        {
+          "id": "x401",
+          "word": "exhausting",
+          "meaning": "使人疲惫不堪的"
+        },
+        {
+          "id": "x402",
+          "word": "popcorn",
+          "meaning": "爆米花"
+        },
+        {
+          "id": "x403",
+          "word": "turn out",
+          "meaning": "结果是；事情以某种方式发生"
+        },
+        {
+          "id": "x404",
+          "word": "entertain",
+          "meaning": "娱乐；使开心"
+        },
+        {
+          "id": "x405",
+          "word": "take one's mind off",
+          "meaning": "使某人暂时不去想"
+        },
+        {
+          "id": "x406",
+          "word": "screening",
+          "meaning": "放映"
+        },
+        {
+          "id": "x407",
+          "word": "motion picture",
+          "meaning": "电影；影片"
+        },
+        {
+          "id": "x408",
+          "word": "shot",
+          "meaning": "（电影）镜头"
+        },
+        {
+          "id": "x409",
+          "word": "film studio",
+          "meaning": "电影制片厂"
+        },
+        {
+          "id": "x410",
+          "word": "panning shot",
+          "meaning": "水平摇摄镜头"
+        },
+        {
+          "id": "x411",
+          "word": "feature-length",
+          "meaning": "达到正片长度的"
+        },
+        {
+          "id": "x412",
+          "word": "credit",
+          "meaning": "称赞；归功于"
+        },
+        {
+          "id": "x413",
+          "word": "orchestra",
+          "meaning": "管弦乐队"
+        },
+        {
+          "id": "x414",
+          "word": "informative",
+          "meaning": "提供有用信息的"
+        },
+        {
+          "id": "x415",
+          "word": "previously",
+          "meaning": "先前；以前"
+        },
+        {
+          "id": "x416",
+          "word": "science fiction",
+          "meaning": "科幻小说；科幻作品"
+        },
+        {
+          "id": "x417",
+          "word": "iconic",
+          "meaning": "标志性的"
+        },
+        {
+          "id": "x418",
+          "word": "cope",
+          "meaning": "对付；应对"
+        },
+        {
+          "id": "x419",
+          "word": "negativism",
+          "meaning": "消极态度；怀疑、否定的倾向"
+        },
+        {
+          "id": "x420",
+          "word": "post-classical",
+          "meaning": "后古典时期的；后古典主义的"
+        },
+        {
+          "id": "x421",
+          "word": "storytelling",
+          "meaning": "讲故事"
+        },
+        {
+          "id": "x422",
+          "word": "controversial",
+          "meaning": "引起争议的"
+        },
+        {
+          "id": "x423",
+          "word": "evolve",
+          "meaning": "逐渐演变"
+        },
+        {
+          "id": "x424",
+          "word": "physically",
+          "meaning": "身体上；体力上"
+        },
+        {
+          "id": "x425",
+          "word": "humanity",
+          "meaning": "人类；人性"
+        },
+        {
+          "id": "x426",
+          "word": "trailer",
+          "meaning": "预告片"
+        },
+        {
+          "id": "x427",
+          "word": "genre",
+          "meaning": "体裁；类型"
+        },
+        {
+          "id": "x428",
+          "word": "celebrity",
+          "meaning": "名人"
+        },
+        {
+          "id": "x429",
+          "word": "fandom",
+          "meaning": "粉丝群体；狂热追捧"
+        },
+        {
+          "id": "x430",
+          "word": "bond",
+          "meaning": "建立亲密互信关系"
+        },
+        {
+          "id": "x431",
+          "word": "haven",
+          "meaning": "安全的地方；避风港"
+        },
+        {
+          "id": "x432",
+          "word": "make fun of",
+          "meaning": "取笑"
+        },
+        {
+          "id": "x433",
+          "word": "nerd",
+          "meaning": "狂热爱好者；书呆子"
+        },
+        {
+          "id": "x434",
+          "word": "offensive",
+          "meaning": "冒犯的；令人不快的"
+        },
+        {
+          "id": "x435",
+          "word": "existence",
+          "meaning": "生活；存在"
+        },
+        {
+          "id": "x436",
+          "word": "blooming",
+          "meaning": "很棒的；盛开的"
+        },
+        {
+          "id": "x437",
+          "word": "franchise",
+          "meaning": "系列影片；系列作品"
+        },
+        {
+          "id": "x438",
+          "word": "look up to",
+          "meaning": "钦佩；敬仰"
+        },
+        {
+          "id": "x439",
+          "word": "aspire",
+          "meaning": "渴望；立志"
+        },
+        {
+          "id": "x440",
+          "word": "emotional",
+          "meaning": "激起感情的；情感的"
+        },
+        {
+          "id": "x441",
+          "word": "address",
+          "meaning": "处理；应对（问题）"
+        },
+        {
+          "id": "x442",
+          "word": "live on",
+          "meaning": "继续存在"
+        },
+        {
+          "id": "x443",
+          "word": "dive into",
+          "meaning": "投入；深入研究"
+        },
+        {
+          "id": "x444",
+          "word": "cinematography",
+          "meaning": "电影摄影艺术"
+        },
+        {
+          "id": "x445",
+          "word": "relish",
+          "meaning": "享受；喜爱"
+        },
+        {
+          "id": "x446",
+          "word": "drift",
+          "meaning": "不知不觉陷入；漂移"
+        },
+        {
+          "id": "x447",
+          "word": "creation",
+          "meaning": "创造；创作"
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "rows": [
+        {
+          "id": "x601",
+          "word": "chart",
+          "meaning": "记录；跟踪"
+        },
+        {
+          "id": "x602",
+          "word": "ebb and flow",
+          "meaning": "起伏；涨落"
+        },
+        {
+          "id": "x603",
+          "word": "geopolitical",
+          "meaning": "地缘政治的"
+        },
+        {
+          "id": "x604",
+          "word": "define",
+          "meaning": "界定；下定义"
+        },
+        {
+          "id": "x605",
+          "word": "for better or worse",
+          "meaning": "不论好坏"
+        },
+        {
+          "id": "x606",
+          "word": "dictum",
+          "meaning": "格言；权威论断"
+        },
+        {
+          "id": "x607",
+          "word": "function",
+          "meaning": "起作用；运转"
+        },
+        {
+          "id": "x608",
+          "word": "prescribe",
+          "meaning": "规定；指定"
+        },
+        {
+          "id": "x609",
+          "word": "modify",
+          "meaning": "修改"
+        },
+        {
+          "id": "x610",
+          "word": "Arab",
+          "meaning": "阿拉伯人"
+        },
+        {
+          "id": "x611",
+          "word": "conquer",
+          "meaning": "占领；征服"
+        },
+        {
+          "id": "x612",
+          "word": "cane sugar",
+          "meaning": "蔗糖"
+        },
+        {
+          "id": "x613",
+          "word": "Jew",
+          "meaning": "犹太人"
+        },
+        {
+          "id": "x614",
+          "word": "okra",
+          "meaning": "秋葵"
+        },
+        {
+          "id": "x615",
+          "word": "sauerkraut",
+          "meaning": "德式酸菜（腌制卷心菜）"
+        },
+        {
+          "id": "x616",
+          "word": "commodity",
+          "meaning": "商品"
+        },
+        {
+          "id": "x617",
+          "word": "witness",
+          "meaning": "看…就知道；见证"
+        },
+        {
+          "id": "x618",
+          "word": "franchise",
+          "meaning": "授予特许经营权"
+        },
+        {
+          "id": "x619",
+          "word": "ubiquity",
+          "meaning": "普遍存在；无处不在"
+        },
+        {
+          "id": "x620",
+          "word": "fusion",
+          "meaning": "混合；融合"
+        },
+        {
+          "id": "x621",
+          "word": "fare",
+          "meaning": "饭菜；食物"
+        },
+        {
+          "id": "x622",
+          "word": "ease",
+          "meaning": "容易；轻松"
+        },
+        {
+          "id": "x623",
+          "word": "exotic",
+          "meaning": "来自异国的"
+        },
+        {
+          "id": "x624",
+          "word": "spice",
+          "meaning": "香料"
+        },
+        {
+          "id": "x625",
+          "word": "fortune",
+          "meaning": "大笔的钱；财富"
+        },
+        {
+          "id": "x626",
+          "word": "lace",
+          "meaning": "给…掺入"
+        },
+        {
+          "id": "x627",
+          "word": "excessive",
+          "meaning": "过度的"
+        },
+        {
+          "id": "x628",
+          "word": "nutmeg",
+          "meaning": "肉豆蔻"
+        },
+        {
+          "id": "x629",
+          "word": "ginger",
+          "meaning": "姜"
+        },
+        {
+          "id": "x630",
+          "word": "cinnamon",
+          "meaning": "肉桂"
+        },
+        {
+          "id": "x631",
+          "word": "monk",
+          "meaning": "修道士；僧侣"
+        },
+        {
+          "id": "x632",
+          "word": "molasses",
+          "meaning": "糖蜜"
+        },
+        {
+          "id": "x633",
+          "word": "cod",
+          "meaning": "鳕鱼"
+        },
+        {
+          "id": "x634",
+          "word": "succession",
+          "meaning": "一连串；连续"
+        },
+        {
+          "id": "x635",
+          "word": "migration",
+          "meaning": "移居；迁徙"
+        },
+        {
+          "id": "x636",
+          "word": "indigenous",
+          "meaning": "本地的；土生土长的"
+        },
+        {
+          "id": "x637",
+          "word": "speed up",
+          "meaning": "加速（动词短语）"
+        },
+        {
+          "id": "x638",
+          "word": "acceleration",
+          "meaning": "加速；加速度（名词）"
+        },
+        {
+          "id": "x639",
+          "word": "relentless",
+          "meaning": "不停的；持续不断的"
+        },
+        {
+          "id": "x640",
+          "word": "bewildering",
+          "meaning": "令人困惑的"
+        },
+        {
+          "id": "x641",
+          "word": "turbot",
+          "meaning": "大菱鲆"
+        },
+        {
+          "id": "x642",
+          "word": "sardine",
+          "meaning": "沙丁鱼"
+        },
+        {
+          "id": "x643",
+          "word": "oyster",
+          "meaning": "牡蛎；蚝"
+        },
+        {
+          "id": "x644",
+          "word": "durian",
+          "meaning": "榴莲"
+        },
+        {
+          "id": "x645",
+          "word": "erosion",
+          "meaning": "削弱；侵蚀"
+        },
+        {
+          "id": "x646",
+          "word": "equality",
+          "meaning": "平等"
+        },
+        {
+          "id": "x647",
+          "word": "classist",
+          "meaning": "有阶级偏见的"
+        },
+        {
+          "id": "x648",
+          "word": "carbohydrate",
+          "meaning": "碳水化合物"
+        },
+        {
+          "id": "x649",
+          "word": "protein",
+          "meaning": "蛋白质"
+        },
+        {
+          "id": "x650",
+          "word": "refuge",
+          "meaning": "避难所；庇护"
+        },
+        {
+          "id": "x651",
+          "word": "increasingly",
+          "meaning": "越来越；日益"
+        },
+        {
+          "id": "x652",
+          "word": "enclave",
+          "meaning": "飞地；聚居区"
+        },
+        {
+          "id": "x653",
+          "word": "originally",
+          "meaning": "起初；原先"
+        },
+        {
+          "id": "x654",
+          "word": "corporate",
+          "meaning": "公司的"
+        },
+        {
+          "id": "x655",
+          "word": "service",
+          "meaning": "提供服务"
+        },
+        {
+          "id": "x656",
+          "word": "collusion",
+          "meaning": "勾结；串通"
+        },
+        {
+          "id": "x657",
+          "word": "produce",
+          "meaning": "农产品"
+        },
+        {
+          "id": "x658",
+          "word": "ratio",
+          "meaning": "比率；比例"
+        },
+        {
+          "id": "x659",
+          "word": "squash",
+          "meaning": "南瓜属植物"
+        },
+        {
+          "id": "x660",
+          "word": "Brussels sprout",
+          "meaning": "抱子甘蓝"
+        },
+        {
+          "id": "x661",
+          "word": "transformation",
+          "meaning": "转变；转型"
+        },
+        {
+          "id": "x662",
+          "word": "luminary",
+          "meaning": "有影响的人物"
+        },
+        {
+          "id": "x663",
+          "word": "creativity",
+          "meaning": "创造力"
+        },
+        {
+          "id": "x664",
+          "word": "belie",
+          "meaning": "掩盖；与…不符"
+        },
+        {
+          "id": "x665",
+          "word": "rarefied",
+          "meaning": "高深精妙的；曲高和寡的"
+        },
+        {
+          "id": "x666",
+          "word": "apprentice",
+          "meaning": "当学徒；学徒"
+        },
+        {
+          "id": "x667",
+          "word": "squeeze out",
+          "meaning": "排挤；挤出"
+        },
+        {
+          "id": "x668",
+          "word": "free-range",
+          "meaning": "散养的"
+        },
+        {
+          "id": "x669",
+          "word": "microbe",
+          "meaning": "微生物"
+        },
+        {
+          "id": "x670",
+          "word": "genetically modified",
+          "meaning": "转基因的"
+        },
+        {
+          "id": "x671",
+          "word": "repellent",
+          "meaning": "防…的；驱避的"
+        },
+        {
+          "id": "x672",
+          "word": "pesticide",
+          "meaning": "农药；杀虫剂"
+        },
+        {
+          "id": "x673",
+          "word": "call for",
+          "meaning": "要求；需要"
+        },
+        {
+          "id": "x674",
+          "word": "assault",
+          "meaning": "攻击；袭击"
+        },
+        {
+          "id": "x675",
+          "word": "salmon",
+          "meaning": "鲑鱼；三文鱼"
+        },
+        {
+          "id": "x676",
+          "word": "tuna",
+          "meaning": "金枪鱼"
+        },
+        {
+          "id": "x677",
+          "word": "survival",
+          "meaning": "存活；生存"
+        },
+        {
+          "id": "x678",
+          "word": "portend",
+          "meaning": "预兆；预示"
+        },
+        {
+          "id": "x679",
+          "word": "consumption",
+          "meaning": "消耗；消费"
+        },
+        {
+          "id": "x680",
+          "word": "tremendous",
+          "meaning": "巨大的"
+        }
+      ]
+    }
   ]
 };

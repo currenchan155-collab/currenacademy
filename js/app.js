@@ -9,7 +9,7 @@ let run=null,voiceId=0;
 function panel(){
  const xp=state.xp;
  $('#profile').innerHTML=`<div class="avatar" aria-hidden="true">✦</div><div class="level"><strong>Lv. ${1+Math.floor(xp/100)}　${titleNow()}</strong><small>${xp%100} / 100 XP</small>${bar(xp%100)}</div><div class="days">🔥 ${streak()} 天<small>连续学习</small></div>`;
- $('#count').textContent=all.filter(q=>record(q).wrong).length;
+ $('#count').textContent=all.concat(examWords).filter(q=>record(q).wrong).length;
 }
 function render(html,front=false){
  $('.homePill').hidden=front;
@@ -34,10 +34,10 @@ function map(i){
  app.insertAdjacentHTML('afterbegin',studyModes(i,false));
 }
 function list(items){
- return items.map(q=>btn('one:'+q.id,`<strong>${esc(label(q))}${q.type==='word'&&q.id.startsWith('u')?' · 自建':''}</strong><small>${record(q).wrong?'待订正':due(q)?'到期复习':mastered(q)?'已掌握':record(q).tries?'学习中':'未开始'}　›</small>`,'row')).join('');
+ return items.map(q=>btn('one:'+q.id,`<strong>${q.unit?'U'+q.unit+' · '+q.id.slice(2)+'　':''}${esc(label(q))}${q.unit?'<small>'+esc(q.meaning)+'</small>':''}${q.type==='word'&&q.id.startsWith('u')?' · 自建':''}</strong><small>${record(q).wrong?'待订正':due(q)?'到期复习':mastered(q)?'已掌握':record(q).tries?'学习中':'未开始'}　›</small>`,'row')).join('');
 }
 function errors(){
- stop();const qs=all.filter(q=>record(q).wrong).sort((a,b)=>record(b).last-record(a).last);
+ stop();const qs=all.concat(examWords).filter(q=>record(q).wrong).sort((a,b)=>record(b).last-record(a).last);
  render(head('错题本')+(qs.length?'<p>点击重练，答对后移出。听辨错词会再次播放。</p>'+list(qs):'<p>暂无待订正的题目。</p>'));
 }
 function start(items,mode,title,options={}){
@@ -125,7 +125,7 @@ app.onsubmit=e=>{
  const q=current();
  if(e.target.id==='writing'){
  const user=$('#typed').value;
- const ok=lower(user)===lower(q.word);
+ const ok=q.unit?examAnswer(user)===examAnswer(q.word):lower(user)===lower(q.word);
  return judge(ok,user,ok?'':spelling(user,q.word));
  }
  const reason=reasonOK(q);if(reason===null)return;
@@ -138,7 +138,7 @@ function advance(){
  if(!run.done)return;
  if(++run.pos<run.items.length)return show();
  const r=run,message=settle(r);stop();
- const back=r.note?noteNext(r.note):subjects.filter(s=>r.items.some(q=>s.items.includes(q)||s.chapters.some(c=>c.boss===q))).map(s=>btn('map:'+subjects.indexOf(s),s.map,'primary')).join('');
+ const back=r.items[0].unit?btn('exam:'+Math.max(0,examGroups.indexOf(group)),'继续复习期末词库','primary'):r.note?noteNext(r.note):subjects.filter(s=>r.items.some(q=>s.items.includes(q)||s.chapters.some(c=>c.boss===q))).map(s=>btn('map:'+subjects.indexOf(s),s.map,'primary')).join('');
  render(`<section class="box study"><small>QUEST COMPLETE</small><h1>挑战完成！ +${r.gain} XP</h1><p class="award">${message}</p><p>完成 ${r.items.length} 项 · 本轮待加强 ${r.items.length-r.ok} 项 · 用时 ${Math.round((Date.now()-r.started)/1000)} 秒</p><div class="actions">${back}${btn('home','回到学院','primary')}${btn('errors','查看错题本')}</div></section>`);
 }
 function saves(){
@@ -163,6 +163,15 @@ document.onclick=e=>{
  switch(act){
  case 'shelf':case 'catalog':case 'read':case 'peek':case 'dismiss':case 'flag':case 'learn':case 'tryNote':studyAction(act,arg,b);break;
  case 'home':home();break;
+ case 'exam':group=examGroups[+arg];map(3);$('#exam').scrollIntoView({block:'start'});break;
+ case 'mapCore':group='全部';map(3);break;
+ case 'block':start(filtered().slice(10*arg,10*arg+10),'cards',group+' · 顺序背词');break;
+ case 'sequence':{
+  const set=filtered().filter(q=>!record(q).tries).slice(0,10);
+  if(set.length)start(set,'cards',group+' · 顺序背词');
+  else tell('本组已全部学过，可按到期顺序复习。');
+  break;
+ }
  case 'map':map(+arg);break;
  case 'errors':errors();break;
  case 'save':saves();break;
@@ -189,7 +198,7 @@ document.onclick=e=>{
  persist();b.textContent=favorite(q)?'★ 已收藏':'☆ 收藏';break}
  case 'repeat':state.repeat=!state.repeat;persist();b.textContent=state.repeat?'连播两次 ✓':'连播两次';speak(1);break;
  case 'one':{
- const q=all.find(t=>t.id===arg),r=record(q);
+ const q=all.concat(examWords).find(t=>t.id===arg),r=record(q);
  const retry=['contrast','enCN','cnEN','spell','audio','dict','gap'].includes(r.retry)?r.retry:r.lastAnswer.startsWith('听辨')?'audio':'cards';
  start([q],q.type==='word'&&r.wrong&&(retry!=='contrast'||q.foil)?retry:'single','单关练习');break}
  case 'accent':state.accent=state.accent==='GB'?'US':'GB';persist();b.textContent=state.accent==='GB'?'英音 ⇄':'美音 ⇄';speak(1);break;
@@ -213,7 +222,7 @@ document.onclick=e=>{
  }
 };
 app.oninput=e=>{const box=e.target.closest('.voucher');if(box)journalTotals(box)};
-app.onchange=e=>{if(e.target.id==='group'){group=e.target.value;map(3)}};
+app.onchange=e=>{if(e.target.id==='group'){group=e.target.value;map(3);if(isExam())$('#exam').scrollIntoView()}};
 document.addEventListener('keydown',e=>{
  if(!run||!$('#voice')||!e.altKey||!['KeyR','KeyS'].includes(e.code))return;
  e.preventDefault();speak(e.code==='KeyS'?.65:1);

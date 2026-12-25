@@ -2,16 +2,20 @@
 let group='全部';
 const listening=()=>['audio','dict'].includes(run.kind);
 const favorite=q=>state.stars.includes(q.id);
-const filtered=()=>words.filter(q=>group==='全部'||q.tags.includes(group)||group==='收藏夹'&&favorite(q)||group==='错词本'&&record(q).wrong);
+const examGroups=['期末考试',...window.COURSE.exam.map(p=>'U'+p.unit)];
+const isExam=()=>examGroups.includes(group);
+const filtered=()=>isExam()?examWords.filter(q=>q.tags.includes(group)):
+ (['收藏夹','错词本'].includes(group)?words.concat(examWords):words).filter(q=>group==='全部'||q.tags.includes(group)||group==='收藏夹'&&favorite(q)||group==='错词本'&&record(q).wrong);
 function bookmarks(q){
  return btn('star:'+q.id,favorite(q)?'★ 已收藏':'☆ 收藏','back');
 }
 function library(){
  const pool=filtered();
- return '<div class="actions"><select aria-label="选择词库" id="group">'+['全部',...categories,'收藏夹','错词本'].map(t=>'<option '+(group===t?'selected':'')+'>'+t+'</option>').join('')+'</select>'+btn('batch','＋ 批量导入')+'</div>'+
+ return (isExam()?'<p>已掌握 '+pool.filter(mastered).length+' / '+pool.length+' · 短语可写 sb. 或 sth.，也可写全称。</p>'+bar(100*pool.filter(mastered).length/pool.length):'')+
+ '<div class="actions"><select aria-label="选择词库" id="group">'+['全部',...examGroups,...categories,'收藏夹','错词本'].map(t=>'<option '+(group===t?'selected':'')+'>'+t+'</option>').join('')+'</select>'+btn('batch','＋ 批量导入')+'</div>'+
  '<p>当前 '+pool.length+' 词 · 到期 '+pool.filter(due).length+' 词 · 熟悉及以上计入掌握</p>'+
- '<div class="modegrid">'+Object.entries(modes).filter(([m])=>m!=='boss').map(([m,t])=>btn(m,t,m==='cards'?'primary':'')).join('')+btn('boss:3','BOSS 模拟战','gold')+'</div>'+
- '<p>例句填空仅抽含原词的例句。模拟战使用当前筛选，章节首通奖励见下方。</p>';
+ '<div class="modegrid">'+Object.entries(modes).filter(([m])=>m!=='boss'&&(!isExam()||m!=='gap')).map(([m,t])=>btn(m,t,m==='cards'?'primary':'')).join('')+btn('boss:3','BOSS 模拟战','gold')+'</div>'+
+ (isExam()?'<p>按笔记顺序翻卡，或选择上方模式随机练习。到期词优先。</p>'+'<details><summary>按编号选组</summary><div class="actions">'+Array.from({length:Math.ceil(pool.length/10)},(_,i)=>btn('block:'+i,(i*10+1)+'–'+Math.min(pool.length,i*10+10))).join('')+'</div></details>'+btn('sequence:1','继续背未学词（'+pool.filter(q=>!record(q).tries).length+'）'):'<p>例句填空仅抽含原词的例句。模拟战使用当前筛选，章节首通奖励见下方。</p>');
 }
 function importDialog(){
  const d=document.createElement('dialog');
@@ -60,6 +64,11 @@ function dailyRound(i){
 function languageOpen(c){
  return state.unlocked.includes(c.id)||state.unlocked.includes('en')||state.cleared.includes('en');
 }
+function examMenu(){
+ return '<section class="box" id="exam"><div class="langTop"><h2>期末考试</h2><b>手写笔记 · '+examWords.length+' 条</b></div>'+
+ '<div class="actions">'+examGroups.map((t,i)=>btn('exam:'+i,(i?t:'全部单元')+' · '+examWords.filter(q=>q.tags.includes(t)).length,group===t?'primary':'')).join('')+'</div>'+
+ (isExam()?library()+'<details><summary>查看本组词表</summary>'+list(filtered())+'</details>'+btn('mapCore','返回核心百词'):'')+'</section>';
+}
 function languageMap(){
  const done=builtins.filter(mastered).length,won=langChapters.filter(c=>state.cleared.includes(c.id)).length;
  const rounds=Array.from({length:10},(_,i)=>{
@@ -76,10 +85,10 @@ function languageMap(){
  const legacy=state.unlocked.includes('en')||state.cleared.includes('en');
  const pool=filtered();
  const guide=$('#pocket')?btn('handbook','百词查阅手册 ↗','bookLink'):'<a class="bookLink" href="./Core100.html?from=app">百词查阅手册 ↗</a>';
- render('<div class="langHeading">'+head(language.map)+guide+'</div><p id="status" role="status"></p><section class="box"><div class="langTop"><h2>每日 10 词</h2><b>核心词掌握 '+done+' / 100</b></div>'+
+ render('<div class="langHeading">'+head(language.map)+guide+'</div><p id="status" role="status"></p>'+examMenu()+'<section class="box"><div class="langTop"><h2>每日 10 词</h2><b>核心词掌握 '+done+' / 100</b></div>'+
  '<p>按序学完十轮，覆盖全部核心词。下方数字为每轮已学词数。</p><div class="roundGrid">'+rounds+'</div></section>'+
- '<h2>自由练习</h2>'+library()+
- '<details><summary>展开所选词库 · '+pool.length+' 词</summary>'+list(pool)+'</details>'+
+ (isExam()?'':'<h2>自由练习</h2>'+library()+
+ '<details><summary>展开所选词库 · '+pool.length+' 词</summary>'+list(pool)+'</details>')+
  '<div class="langTop"><h2>章节闯关</h2><b>'+won+' / 4 场 BOSS</b></div><p>每章掌握 25 词后解锁十题综合战。每题答对且评级至少为「基本认识」，首通 +80 XP。</p>'+
  (legacy?'<p class="award">旧版英语挑战资格已保留，四场章节奖励独立结算。</p>':'')+
  '<div class="towerGrid">'+cards+'</div>');
@@ -126,7 +135,7 @@ function practice(mode){
 }
 function wordPanel(q){
  const k=run.kind,hear=listening(),writing=['dict','spell','gap'].includes(k);
- let body='<div class="title"><small>'+(k==='contrast'?'易混词辨析':modes[k])+'</small>'+bookmarks(q)+'</div>';
+ let body='<div class="title"><small>'+(q.unit?'U'+q.unit+' · '+q.id.slice(2)+'　':'')+(k==='contrast'?'易混词辨析':modes[k])+'</small>'+bookmarks(q)+'</div>';
  const heading=hear?'听一听，写下或选出单词':['gap','contrast'].includes(k)?gapText(q):['spell','cnEN'].includes(k)?q.meaning:q.word;
  body+='<h2 class="word">'+esc(heading)+'</h2>';
  if(hear&&(q.ipa&&builtins.some(w=>w!==q&&w.ipa===q.ipa)||q.listenHint))body+='<p class="listenCue">语境提示 · '+esc(q.translation||q.meaning)+'</p>';
@@ -138,7 +147,7 @@ function wordPanel(q){
  if(k==='gap')body+='<p>'+esc(q.translation||q.meaning)+'</p>';
  body+='<form id="writing"><label>输入英文<input id="typed" lang="en" maxlength="90" required autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><button class="primary">核对拼写</button></form>';
  }else{
- const others=distinctWords(shuffle(words.filter(w=>w.word.toLowerCase()!==q.word.toLowerCase()&&w.meaning!==q.meaning&&(!hear||(!q.ipa||q.ipa!==w.ipa)&&(!q.listenHint||w.word!==q.foil)))));
+ const others=distinctWords(shuffle((q.unit?examWords.filter(w=>w.unit===q.unit):words).filter(w=>w.word.toLowerCase()!==q.word.toLowerCase()&&w.meaning!==q.meaning&&(!hear||(!q.ipa||q.ipa!==w.ipa)&&(!q.listenHint||w.word!==q.foil)))));
  const unique=[...new Map(others.map(w=>[w.meaning,w])).values()];
  if(k==='contrast'){
   body+='<p>'+esc(q.translation)+'</p><small>根据句意选出本卡原词 · '+esc(q.meaning)+'</small>';
@@ -152,6 +161,10 @@ function wordPanel(q){
  }
  if(hear)body+=btn('silent','无声音？换成文字练习','back');
  return body;
+}
+function examAnswer(t){
+ return lower(t).replace(/[’‘]/g,"'").replace(/\bsb\b\.?/g,'somebody').replace(/\bsth\b\.?/g,'something')
+ .replace(/^get to grips with /,'come to grips with ').replace(/^seagull$/,'sea gull');
 }
 const lower=t=>t.trim().toLowerCase().replace(/\s+/g,' ');
 function spelling(input,target){
